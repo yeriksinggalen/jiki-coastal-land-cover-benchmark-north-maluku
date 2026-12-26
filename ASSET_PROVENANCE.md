@@ -1,0 +1,2 @@
+# Concept illustrations
+Four decorative illustrations were generated using Gemini Nano Banana 3 on 26 December 2026 from a generic research-portal image prompt. Each image is fictional conceptual imagery, not an actual study location, observation, model result or scientific figure. No private source images were uploaded. The workflow SVG and editable Draw.io diagram represent the proposed method, not results. DOI records are public bibliographic metadata linking to source publications.
