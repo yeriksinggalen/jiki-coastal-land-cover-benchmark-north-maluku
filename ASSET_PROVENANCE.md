@@ -1,2 +1,8 @@
 # Concept illustrations
 Four decorative illustrations were generated using Gemini Nano Banana 3 on 26 December 2026 from a generic research-portal image prompt. Each image is fictional conceptual imagery, not an actual study location, observation, model result or scientific figure. No private source images were uploaded. The workflow SVG and editable Draw.io diagram represent the proposed method, not results. DOI records are public bibliographic metadata linking to source publications.
+
+## Public QGIS context map
+A genuine QGIS 4.4 layout of North Maluku's ten regencies/cities, prepared exclusively from openly licensed geographic data: geoBoundaries gbOpen Indonesia ADM2 (2020), boundary ID IDN-ADM2-22746128, source BPS, WFP, OCHA ROAP, CC BY 3.0 IGO ([official metadata](https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM2/), [license](https://creativecommons.org/licenses/by/3.0/igo/)). Geographic filtering and cartographic styling applied to the distributed simplified geometry. Locator uses geoBoundaries ADM1 (2017), IDN-ADM1-65028918, © OpenStreetMap contributors/Wambacher, ODbL 1.0 ([official metadata](https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/), [attribution and terms](https://www.openstreetmap.org/copyright)). Only the rendered PNG (Produced Work) is public; no raw geography, BIG layers, sampling locations or classified pixels are present.
+
+## VOSviewer
+Three unchanged native visualization PNGs (network, density and overlay using explicit 2021–2025 colour scale), 2620 × 1800 px. Selected corpus of 35 articles, 120 terms, six clusters and 2,323 links. These are descriptive term co-occurrence visualizations, not a systematic review or classifier result. No proprietary article content or annotated pages are included.

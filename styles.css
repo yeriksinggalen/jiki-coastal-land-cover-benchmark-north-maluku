@@ -4,3 +4,24 @@
 @media(max-width:360px){.shell{padding-left:11px;padding-right:11px}.hero h1{font-size:32px}.card-actions{flex-direction:column;align-items:stretch}.source-row{align-items:start}.filter-bar{grid-template-columns:1fr}.filter-bar input,.filter-bar button{grid-column:auto}.hero-figure figcaption{font-size:10px}.stat b{font-size:26px}}
 
 .diagram-tabs{margin:0 18px 10px}.diagram-panel .image-button img{max-height:none}.diagram-panel .image-button{padding:0 16px 0}.diagram-panel .caption{margin:10px 22px 12px}
+
+/* Public evidence galleries: preserve the native scientific figure aspect ratio. */
+.published-figure,.vos-card{overflow:hidden;margin:0 0 20px;border-radius:14px}
+.published-figure .card-head,.vos-card .card-head{flex-wrap:wrap;gap:12px}
+.evidence-image{padding:0 16px!important}
+.evidence-image img,.vos-card .evidence-image img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;background:white;border:1px solid var(--line);border-radius:6px}
+.figure-caption{padding:10px 18px 16px;color:var(--muted);font-size:13px;line-height:1.55}
+.figure-caption p+p{margin-top:6px}
+.figure-caption a,.figure-downloads a{font-weight:650}
+.literature-intro{margin-bottom:16px}
+.vos-summary{padding:22px}
+.vos-summary p{margin:8px 0 16px;color:var(--muted)}
+.vos-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.vos-metrics span{border:1px solid var(--line);background:var(--soft);border-radius:8px;padding:12px;display:block;font-size:13px;color:var(--muted)}
+.vos-metrics b{display:block;font-size:26px;color:var(--navy)}
+.figure-downloads{display:flex;flex-wrap:wrap;gap:12px;margin:0 18px;font-size:13px}
+@media(max-width:800px){.evidence-image{padding:0 8px!important}.figure-caption{padding:10px 13px 14px}.vos-summary{padding:16px}.vos-metrics{grid-template-columns:1fr 1fr}.vos-metrics b{font-size:23px}.figure-downloads{margin:0 13px;gap:8px}.figure-downloads a{padding:6px 0}}
+.observed-summary{margin-bottom:16px;padding:20px 22px}
+.observed-summary h3{margin:6px 0 8px}
+.observed-summary p{color:var(--muted);line-height:1.65}
+@media(max-width:800px){.observed-summary{padding:16px}}
