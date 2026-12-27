@@ -77,3 +77,43 @@
 .district-row span {color:var(--navy);font-size:12px;font-weight:650;line-height:1.3}
 .district-row small {font-variant-numeric:tabular-nums;color:var(--muted);font-size:10px;white-space:nowrap}
 @media(max-width:800px){.atlas-grid{grid-template-columns:1fr;padding:0 8px 8px;gap:10px}#districtMap{height:380px}.atlas-panel{padding:12px}.district-list{max-height:220px}.atlas-toolbar .button{min-height:36px}.atlas-actions a,.atlas-actions button{width:100%}}
+
+/* Public research-scope overlay and actual aggregate group counts. */
+.scope-intro{margin:0 16px 12px;padding:11px 14px;background:#f6eee5;border-left:4px solid #ac5f34;border-radius:7px;font-size:13px;line-height:1.55;color:#43545c}
+.scope-intro b{color:var(--navy)}
+.scope-legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px;padding:12px;background:#fff;border-top:1px solid var(--line)}
+.scope-legend>div{display:flex;align-items:center;gap:8px;min-width:0}
+.scope-legend i{width:18px;height:15px;flex:0 0 18px;border-radius:3px;border:1px solid #424d54}
+.scope-legend b,.scope-legend small{display:block;font-size:11px;line-height:1.35}
+.scope-legend b{color:var(--navy)}.scope-legend small{color:var(--muted)}
+.legend-inland{background:#db8536;border-color:#a85d22!important}.legend-nearshore{background:#248a99;border-color:#146c7c!important}.legend-study{background:#e7cba9;border:2px solid #8c5335!important}.legend-context{background:#e0e5e5;border:1px dashed #687f85!important}
+.district-study{border:1px solid #c5d7d6;background:#f4faf8;border-radius:8px;padding:11px;margin-top:10px}
+.district-study[data-study="false"]{background:#f5f6f6;border-color:#d2dade}
+.scope-tag{display:inline-block;padding:3px 8px;background:#d9ede2;color:#285f4b;border-radius:20px;font-size:10px;font-weight:750;letter-spacing:.025em}
+.district-study[data-study="false"] .scope-tag{background:#e3e6e8;color:#465a61}
+.district-study h5{font-size:15px;line-height:1.3;margin:7px 0;color:var(--navy)}
+.district-study p{margin:5px 0 7px}
+.study-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.study-metrics div{background:white;padding:7px 5px;border:1px solid #d7e3df;border-radius:5px;text-align:center}
+.study-metrics b{display:block;font-size:18px;line-height:1.2;color:#226b65}
+.study-metrics small{font-size:10px;line-height:1.3;margin:4px 0}
+.scope-group-zoom{font-size:11px;min-height:30px;margin-top:6px;width:100%}
+.district-row{grid-template-columns:10px minmax(0,1fr) auto}
+.district-row .district-role{display:block;font-size:10px;color:#52725d;margin-top:3px;font-weight:500;line-height:1.1}
+.district-row[data-study="false"] .district-role{color:var(--muted)}
+.scope-group-section{margin:3px 16px 13px;padding:13px 12px;background:#f6f8f7;border:1px solid var(--line);border-radius:10px}
+.scope-group-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.scope-group-heading h4{color:var(--navy);font-size:17px;margin:3px 0 0}
+.scope-group-heading>span{font-size:11px;color:var(--muted);font-weight:650}
+.scope-group-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.scope-group-card{min-width:0;cursor:pointer;text-align:left;border:1px solid #c6d6d2;border-radius:7px;background:#fff;color:var(--navy);padding:10px;font:inherit}
+.scope-group-card:hover,.scope-group-card[aria-pressed="true"]{background:#edf5f1;border-color:#2c8273;box-shadow:0 0 0 1px #2c8273}
+.scope-group-card b,.scope-group-card span,.scope-group-card small{display:block}
+.scope-group-card b{font-size:13px;line-height:1.25}
+.scope-group-card span{font-size:11px;color:#46605f;margin:5px 0}
+.scope-group-card small{font-size:10px;color:var(--muted);line-height:1.35}
+.scope-group-note{font-size:11px;line-height:1.5;color:var(--muted);margin:10px 0 0}
+@media(max-width:900px){.scope-group-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.scope-intro{margin-left:8px;margin-right:8px;font-size:12px}.scope-group-section{margin:3px 8px 12px}.scope-group-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.scope-legend{gap:7px;padding:9px}.scope-legend b,.scope-legend small{font-size:10px}.study-metrics b{font-size:17px}}
+#studyGroupMetrics[hidden],#zoomStudyGroup[hidden]{display:none}
+@media(max-width:600px){.district-atlas>.card-head{display:flex;flex-direction:column;align-items:flex-start;gap:6px}.district-atlas>.card-head h3{max-width:none;margin-top:4px}.district-atlas>.card-head .pill{margin:0}.scope-intro{padding:9px 11px}}
